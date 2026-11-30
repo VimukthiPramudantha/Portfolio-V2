@@ -33,7 +33,7 @@ export default function CareerSection() {
 
   const education = [
     "🎓 HND in Software Engineering – ICBT Campus",
-    "🎓 BSc (Hons) Software Engineering – ICBT Campus (Ongoing)",
+    "🎓 BSc (Hons) Software Engineering – ICBT Campus",
     "🏫 Defence Services College – Colombo",
   ]
 
