@@ -15,6 +15,13 @@ interface PortfolioItem {
 const productDesignItems: PortfolioItem[] = [
   {
     id: "trebly",
+    title: "AudioFork",
+    image: "/images/portfolio/AudioFork.jpg",
+    link: "https://github.com/VimukthiPramudantha/AudioFork",
+    delay: 0,
+  },
+  {
+    id: "trebly",
     title: "Phira",
     image: "/images/portfolio/Phira.png",
     link: "https://github.com/Sandakan/Phira",
